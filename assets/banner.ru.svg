@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="290" viewBox="0 0 1080 290" role="img" aria-label="Кирилл Клочков, аналитик данных, прикладное ML и AI">
+<defs><linearGradient id="hero" x2="1" y2=".6"><stop stop-color="#142943"/><stop offset="1" stop-color="#0b172b"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#81aec6" stroke-opacity=".09"/></pattern></defs>
+<rect width="1080" height="290" rx="22" fill="url(#hero)"/><rect width="1080" height="290" rx="22" fill="url(#grid)"/>
+<rect x="42" y="38" width="4" height="214" rx="2" fill="#62e0bd"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="68" y="66" fill="#62e0bd" letter-spacing="3.1" font-size="14" font-weight="bold">ПОРТФОЛИО / ДАННЫЕ И МАШИННОЕ ОБУЧЕНИЕ</text>
+<text x="65" y="132" font-size="58" font-weight="bold" fill="#f6f9ff">Кирилл Клочков</text>
+<text x="68" y="174" font-size="25" fill="#bfd2e5">Аналитик данных · Прикладное ML и AI</text>
+<text x="68" y="218" font-size="17" fill="#8ea9c2">Аналитика  /  Data Engineering  /  Оценка моделей</text></g>
+<g fill="none" stroke="#62e0bd" stroke-width="2.8" opacity=".70"><rect x="785" y="61" width="64" height="58" rx="9"/><rect x="785" y="172" width="64" height="58" rx="9"/><rect x="921" y="111" width="100" height="72" rx="10"/><path d="M849 90H883V147H921M849 201H883V147M946 158L960 134L973 148L989 122"/><circle cx="883" cy="147" r="6" fill="#62e0bd"/><path d="M800 78H834M800 91H834M800 104H825M800 189H834M800 202H834M800 215H825"/></g></svg>
